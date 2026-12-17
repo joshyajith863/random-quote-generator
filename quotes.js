@@ -1,0 +1,17 @@
+const QUOTES = [
+  { text: "The best way to get started is to quit talking and begin doing.", author: "Walt Disney" },
+  { text: "Simplicity is prerequisite for reliability.", author: "Edsger W. Dijkstra" },
+  { text: "It always seems impossible until it's done.", author: "Nelson Mandela" },
+  { text: "Whether you think you can, or you think you can't, you're right.", author: "Henry Ford" },
+  { text: "Programs must be written for people to read, and only incidentally for machines to execute.", author: "Harold Abelson" },
+  { text: "The only way to do great work is to love what you do.", author: "Steve Jobs" },
+  { text: "Do what you can, with what you have, where you are.", author: "Theodore Roosevelt" },
+  { text: "First, solve the problem. Then, write the code.", author: "John Johnson" },
+  { text: "In the middle of difficulty lies opportunity.", author: "Albert Einstein" },
+  { text: "Well done is better than well said.", author: "Benjamin Franklin" },
+  { text: "Act as if what you do makes a difference. It does.", author: "William James" },
+  { text: "Make it work, make it right, make it fast.", author: "Kent Beck" },
+  { text: "Quality is not an act, it is a habit.", author: "Will Durant" },
+  { text: "Everything should be made as simple as possible, but not simpler.", author: "Albert Einstein" },
+  { text: "You miss 100% of the shots you don't take.", author: "Wayne Gretzky" },
+];
